@@ -2,8 +2,9 @@ Welcome to the VM3 wiki!
 
 ## 開発ブランチ
 clone して
-masterから branch developerでちぎって
-pushしてください。
+masterから branch つくろう。
+実装する機能ごととか、小さい単位でブランチ切ったほうがいいかな
+（addChainとか、CreateKeyとか。やることにわけて・・・）
 レビュー通してMasterにプッシュします。
 （SDK等、二次配布禁止のものをMasterにぶち込まないため）
 
